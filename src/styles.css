@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+.nav { margin-bottom: 20px; }
+input, select { margin: 5px; padding: 6px; }
+button { margin: 5px; padding: 6px 10px; }
+.card { padding: 12px; border: 1px solid #ddd; border-radius: 8px; margin-bottom: 12px; max-width:600px;}
